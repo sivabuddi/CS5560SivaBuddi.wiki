@@ -35,6 +35,9 @@ Input: Choose Dataset from the web (a text file) NLP Tasks:
 ## b). Code and Output for Named entity recognizer (NER)
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CORENLP_INPUTFILE_NER_CODE.PNG)
 
+## c). Code and Output for Sentiment Analysis
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/Sentiment_Result_Code.PNG)
+
 ## a,b,c,d). Code for POS, NER, CO-Reference and Sentiment Analysis
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CoreNLP_CODE_ICP2_2.png)
  
