@@ -1,8 +1,19 @@
-1. Spacy Code for POS, NER and Coreference Resolution.
+## 1. Generate the following NLP tasks for the following sentence manually.
+
+       Input: a.The dog saw John in the park
+              b.The little bear saw the fine fat trout in the rocky brook.
+## NLP Tasks:
+
+              a. Part-of-speech(POS) tagger
+              b. Named entity recognizer (NER)
+              c. Co-reference resolution system
+
+
+### a, b, c) Spacy Code for POS, NER and Coreference Resolution.
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/Spacy_Code_1.png)
 
-2. Output for POS, NER and Coreference Resolution.
-
+### a,b, c) Output for POS, NER and Coreference Resolution.
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/Spacy_Ouput.png)
 
 2.Create an NLP project for the following tasks using CoreNLP
 
