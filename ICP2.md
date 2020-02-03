@@ -42,5 +42,5 @@ Input: Choose Dataset from the web (a text file) NLP Tasks:
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/Sentiment_Result_Code.PNG)
 
 ## d). Code for POS, NER, CO-Reference and Sentiment Analysis
-![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CoreNLP_CODE_ICP2_2.png)
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP2/ICP2_2_CoreNLP_Code_complete.png)
  
