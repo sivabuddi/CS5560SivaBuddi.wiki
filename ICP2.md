@@ -1,3 +1,9 @@
+1. Spacy Code for POS, NER and Coreference Resolution.
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/Spacy_Code_1.png)
+
+2. Output for POS, NER and Coreference Resolution.
+
+
 2.Create an NLP project for the following tasks using CoreNLP
 
 Input: Choose Dataset from the web (a text file) NLP Tasks:
