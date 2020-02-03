@@ -27,10 +27,10 @@ Input: Choose Dataset from the web (a text file) NLP Tasks:
 ## a. Input file  
  ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CORENLP_INPUTFILE.PNG)
 
-## b. Code and Output  for POS 
+## a. Code and Output  for POS 
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CORENLP_INPUTFILE_POS_CODE.PNG)
 
-## c. Code and Output for Named entity recognizer (NER)
+## b. Code and Output for Named entity recognizer (NER)
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CORENLP_INPUTFILE_NER_CODE.PNG)
 
 
