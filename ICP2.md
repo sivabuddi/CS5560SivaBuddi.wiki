@@ -10,10 +10,10 @@
 
 
 ### a, b, c) Spacy Code for POS, NER and Coreference Resolution.
-![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/Spacy_Code_1.png)
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP2/Spacy_Code_1.png)
 
 ### a,b, c) Output for POS, NER and Coreference Resolution.
-![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/Spacy_Ouput.png)
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP2/Spacy_Ouput.png)
 
 
 
@@ -27,13 +27,13 @@ Input: Choose Dataset from the web (a text file) NLP Tasks:
      d.systemd.Sentiment Analysis
 
 ## a. Input file  
- ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CORENLP_INPUTFILE.PNG)
+ ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP2/CORENLP_INPUTFILE_POS.PNG)
 
 ## a). Code and Output  for POS 
-![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CORENLP_INPUTFILE_POS_CODE.PNG)
+ ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP2/CORENLP_INPUTFILE_POS_CODE.PNG)
 
 ## b). Code and Output for Named entity recognizer (NER)
-![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CORENLP_INPUTFILE_NER_CODE.PNG)
+ ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP2/CORENLP_INPUTFILE_NER_CODE.PNG)
 
 ## c). Code and Output for Sentiment Analysis
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/Sentiment_Result_Code.PNG)
