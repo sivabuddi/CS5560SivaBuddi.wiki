@@ -15,6 +15,8 @@
 ### a,b, c) Output for POS, NER and Coreference Resolution.
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/Spacy_Ouput.png)
 
+
+
 2.Create an NLP project for the following tasks using CoreNLP
 
 Input: Choose Dataset from the web (a text file) NLP Tasks:
@@ -27,11 +29,12 @@ Input: Choose Dataset from the web (a text file) NLP Tasks:
 ## a. Input file  
  ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CORENLP_INPUTFILE.PNG)
 
-## a. Code and Output  for POS 
+## a). Code and Output  for POS 
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CORENLP_INPUTFILE_POS_CODE.PNG)
 
-## b. Code and Output for Named entity recognizer (NER)
+## b). Code and Output for Named entity recognizer (NER)
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CORENLP_INPUTFILE_NER_CODE.PNG)
 
-
+## a,b,c,d). Code for POS, NER, CO-Reference and Sentiment Analysis
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/CoreNLP_CODE_ICP2_2.png)
  
