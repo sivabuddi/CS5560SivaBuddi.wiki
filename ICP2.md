@@ -17,7 +17,7 @@
 
 
 
-2.Create an NLP project for the following tasks using CoreNLP
+## 2.Create an NLP project for the following tasks using CoreNLP
 
 Input: Choose Dataset from the web (a text file) NLP Tasks:
 
