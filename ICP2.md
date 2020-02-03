@@ -7,10 +7,13 @@ Input: Choose Dataset from the web (a text file) NLP Tasks:
      c.Co-reference resolution 
      d.systemd.Sentiment Analysis
 
-## a. POS Tagger 
+## a. Input file  
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP2/CORENLP_INPUTFILE_POS.PNG)
 
-## b.Named entity recognizer (NER)
+## b. Code and Output for Named entity recognizer (NER)
 Input: 
 
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP2/CORENLP_INPUTFILE_NER_CODE.PNG)
+
+## c. Code and Ouput  for POS 
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP2/CORENLP_INPUTFILE_POS_CODE.PNG)
