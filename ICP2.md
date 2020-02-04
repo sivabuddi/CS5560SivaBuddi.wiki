@@ -42,4 +42,9 @@
 
 ## f). Code for POS, NER, CO-Reference and Sentiment Analysis
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP2/ICP2_2_CoreNLP_Code_complete.png)
+
+## g). Code for POS, NER, CO-Reference and Sentiment Analysis
+**Note:** Code I already produced for Co-reference analysis. But it is not working on my desktop due to insufficient 
+heap memory and it rises java exception. But in spacy package it works well. 
+
  
