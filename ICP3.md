@@ -5,7 +5,7 @@
 ###  Triplet Code Extraction 
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP3/Figures/ICP3_1_Code.png)
 
-###  Triplet  Extraction Result **
+###  Triplet  Extraction Result 
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP3/Figures/ICP3_1_Result.png)
 
 ###  Word Net Task:Perform following lexical relations: 
