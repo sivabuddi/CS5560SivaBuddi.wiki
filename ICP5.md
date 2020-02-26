@@ -10,4 +10,8 @@
      b.Find out the top TF-IDF words for the lemmatized input
      c.Find out the top TF-IDF words for the n-gram based input.
 
-### 2. Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
+### 2. Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words.
+
+     a.Try without NLP
+     b.Try with Lemmatization
+     c.Try with NGrams
