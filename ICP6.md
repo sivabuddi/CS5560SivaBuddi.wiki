@@ -19,6 +19,7 @@
 ### Case 3: No of topics =10, No.of.words =7
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP6/Figure/visuals3.png)
 
-## Conclusion: No.of.words per each topic increases, it leads to overlapping the topics one another. Reason behind this is, data set only have fixed number of words. So when the words are increased in the topics, it appears the same words can be having different level probability to fall under a certain topic. which means same words can be overlapped between topics however it would be holding different level of probability.
+## Conclusion: 
+No.of.words per each topic increases, it leads to overlapping the topics one another. Reason behind this is, data set only have fixed number of words. So when the words are increased in the topics, it appears the same words can be having different level probability to fall under a certain topic. which means same words can be overlapped between topics however it would be holding different level of probability.
 
 
