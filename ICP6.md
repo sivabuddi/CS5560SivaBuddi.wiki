@@ -4,3 +4,5 @@
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP6/Figure/Result2.png)
 ## VISUALIZATION
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP6/Figure/Visuals.png)
+
+## 2. Write down the differences/similarities you observed while running the model on different number of topics and words.
