@@ -1,4 +1,7 @@
 ## 1. Find an open source text data and run the source code on this new data with different number of topics and words and show your pyLDAvis visualization.
+
+## Source Code
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP6/Figure/SourceCode.png)
 ## RESULT
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP6/Figure/Result1.png)
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP6/Figure/Result2.png)
