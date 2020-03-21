@@ -9,3 +9,5 @@
            b.List the unique Subjects <S> 
            c. List the unique Objects <O> 
      4. Display your ontologies using VOWL  (http://www.visualdataweb.de/webvowl/)
+
+
