@@ -22,9 +22,6 @@ He took charge of his family's real-estate business in 1971, renamed it The Trum
 Trump later started various side ventures, mostly by licensing his name.
 
 
-## a.Report the entities.
-![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP7/Figures/2_Entities_Classes.png)
-
 
 ## 2. Perform OpenIE (triplet extraction) on the Abstracts by using python and have Triplets ready for ontology <S,P,O>.
 
