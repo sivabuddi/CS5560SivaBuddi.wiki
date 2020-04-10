@@ -1,2 +1,31 @@
-    1) Use the source code and change the train/test ratio and compare your findings with original train/test split (80/20). Explain why you are observing these changes (if any).
-    2)  Also change the validation reviews and run the model again. Report any changes you observe and explain your results. 
+### 1. Perform the following Steps:
+
+**i) Use the source code and change the train/test ratio and compare your findings with original train/test split (80/20). Explain why you are observing these changes (if any).**
+
+### a) Inspect the data
+
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/1_Inspect_Dataset.png)
+
+### b) Training and Testing Split (80-20)
+
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/Testing_80_20_ICP10_1.png)
+
+### c) Training and Testing Split (70-30)
+
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/Testing_70_30_ICP10_1.png)
+
+### d) Training and Testing Split (60-40)
+
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/Testing_60_40_ICP10_1.png)
+
+### e) Training and Testing Split (50-50)
+
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/Testing_50_50_ICP10_1.png)
+
+**ii) Also change the validation reviews and run the model again. Report any changes you observe and explain your results.**
+
+### **Reviews altered**
+
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/2_ICP10_2_Review_Changes.png)
+
+
