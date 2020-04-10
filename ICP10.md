@@ -2,6 +2,13 @@
 
 **i) Use the source code and change the train/test ratio and compare your findings with original train/test split (80/20). Explain why you are observing these changes (if any).**
 
+## Code for Inspecting and Classifying the data:
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/Code_1.png)
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/Code_2.png)
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/Code_3.png)
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/Code_4.png)
+
+
 ### a) Inspect the data
 
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/1_Inspect_Dataset.png)
@@ -32,6 +39,9 @@ Most occurring informative word is 'outstanding' in any type of splitting which 
 **ii) Also change the validation reviews and run the model again. Report any changes you observe and explain your results.**
 
 ### **Reviews altered**
+
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/2_Code_Reviews.png)
+
 
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/2_ICP10_2_Review_Changes.png)
 
