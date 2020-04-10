@@ -35,4 +35,5 @@ Most occurring informative word is 'outstanding' in any type of splitting which 
 
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP10/Figures/2_ICP10_2_Review_Changes.png)
 
-
+### **Observation:**
+ Most of the reviews i alter, it predicts the  correct outcome. But few scenarios, for example Review 2 (highlighted one)  in the output, predict the outcome to be  **pos** instead of **neg**.
