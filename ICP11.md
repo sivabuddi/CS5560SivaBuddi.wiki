@@ -28,3 +28,10 @@ epochs=15, batch_size=32, verbose=2, validation_split=0.2
 Hyper parameters are epochs=30, batch_size=32, verbose=2, validation_split=0.2
 No.of.epochs increase, accuracy of the model increased from 47.02% to 48 96%.
 ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP11/Figures/CIFAR_Change_Epochs.png)
+
+
+### Training Accuracy vs Testing Accuracy
+Hyper parameters are epochs=50, batch_size=32, verbose=2, validation_split=0.2
+No.of.epochs increases from 30 to 50, Training Accuracy increase from 58 to 66 percent, but it does not that much  affect in testing accuracy.
+
+![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP11/Figures/Accuracy_Train_Test.png)
