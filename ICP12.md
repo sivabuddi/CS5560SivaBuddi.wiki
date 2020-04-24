@@ -34,5 +34,11 @@
 
    **3. Compare the model performance on this modified data.**
 
-   When we compare with original data, Over sampling provided better performance compared to down sampling. See the git repository code for the complete analysis.
+   When we perform sampling original data set, **Over sampling provided better performance(99.2%) compared to down sampling(97.6%)**. See the git repository code for the complete analysis.
+
+   ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP12/Figures/Acc_Up_Sampling.png)    
+  
+   ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP12/Figures/Acc_Down_Sampling.png)
+
+  
    
