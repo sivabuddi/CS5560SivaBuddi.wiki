@@ -13,7 +13,26 @@
 **b. ICP Tasks:**
 
    **1. Solve the data imbalance issue with either random Under sampling or random oversampling.**
+    ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP12/Figures/Original_Data.png)
+    **After Up Sampling**
+    ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP12/Figures/Up_Sampling1.png)
+    **After Down Sampling**
+    ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP12/Figures/Down_Sampling.png)
+
 
    **2. Report on new class ratio**
 
+    Down Sampling Ratio of spam / ham is 33 % and 66.6% respectively. By the time, Accuracy is 97.6%
+
+   ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP12/Figures/Acc_Down_Sampling.png)
+
+    Up Sampling Ratio of spam / ham is equal distributed and spam data points rises from 747 to 4825. By the time, Accuracy is 99.6%
+
+   ![](https://github.com/sivabuddi/CS5560SivaBuddi/blob/master/ICP12/Figures/Acc_Up_Sampling.png)    
+  
+   
+
    **3. Compare the model performance on this modified data.**
+
+   When we compare with original data, Over sampling provided better performance compared to down sampling. See the git repository code for the complete analysis.
+   
